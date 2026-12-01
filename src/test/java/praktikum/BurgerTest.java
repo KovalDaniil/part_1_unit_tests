@@ -12,7 +12,6 @@ import org.mockito.junit.jupiter.MockitoExtension;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
@@ -20,12 +19,17 @@ import static org.mockito.Mockito.when;
 
 @ExtendWith(MockitoExtension.class)
 class BurgerTest {
+
     private static final float PRICE_DELTA = 0.0001f;
+
     @Mock
     private Bun bunMock;
+
     @Mock
     private Ingredient ingredientMock;
+
     private Burger burger;
+
     @BeforeEach
     void setUp() {
         burger = new Burger();
